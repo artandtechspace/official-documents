@@ -2,7 +2,7 @@
 
 **Nutzungskonzept für die gemeinsame Nutzung, Organisation und Zusammenarbeit**
 
-**Konsolidierter Arbeitsentwurf · Version 1.0.0-rc.6 · 10. Oktober 2026**
+**Konsolidierter Arbeitsentwurf · Version 1.0.0-rc.8 · 10. Oktober 2026**
 
 [Changelog](https://app.notion.com/p/Changelog-839cc2669a5e82d9bc3201c78fdf15a7?pvs=21)
 
@@ -122,48 +122,15 @@ Eine Stornierung aus persönlichen oder inhaltlichen Gründen ist ausgeschlossen
 
 **1. Kurse und Angebote**
 
-1. Kurse und Angebote sind zeitlich begrenzte Aktivitäten mit einem festgelegten Thema oder Zweck.
-2. Für die Teilnahme können Anmeldezeiträume sowie nachvollziehbare Teilnahmevoraussetzungen festgelegt werden.
-3. Personen, die die festgelegten Teilnahmevoraussetzungen erfüllen, muss innerhalb des Anmeldezeitraums eine tatsächliche und zugängliche Möglichkeit zur Anmeldung gegeben werden.
-4. Teilnahmevoraussetzungen und Anmeldeverfahren dürfen nicht so ausgestaltet werden, dass faktisch nur ein vorab bestimmter oder geschlossener Personenkreis teilnehmen kann.
-5. Mit Ablauf des Anmeldezeitraums oder bei Erreichen der vorgesehenen Teilnehmendenzahl kann die Anmeldung geschlossen werden.
-6. Das Schließen der Anmeldung führt nicht dazu, dass der Kurs oder das Angebot als geschlossene Nutzung gilt.
-
-<aside>
-💡
-
-**Vorschlag: Kurse und Angebote – sechs Unterpunkte zusammenfassen (noch nicht übernommen)**
-
 Kurse und Angebote sind zeitlich begrenzte Aktivitäten mit festgelegtem Thema oder Zweck. Anmeldezeiträume und nachvollziehbare Teilnahmevoraussetzungen können festgelegt werden. Wer diese erfüllt, muss während des Anmeldezeitraums eine tatsächliche, zugängliche Anmeldemöglichkeit erhalten. Voraussetzungen und Anmeldeverfahren dürfen die Teilnahme nicht faktisch auf einen vorab bestimmten oder geschlossenen Personenkreis beschränken. Nach Fristablauf oder bei erreichter Teilnehmendenzahl darf die Anmeldung geschlossen werden. Dadurch gilt der Kurs oder das Angebot nicht als geschlossene Nutzung.
-
-</aside>
 
 **2. Offene Nutzung**
 
-1. Eine hierzu berechtigte und verantwortliche Person kann den Ort oder einzelne freigegebene Bereiche für eine offene Nutzung öffnen.
-2. Im Rahmen der zulässigen Kapazität und der jeweiligen Bereichsfreigaben sind Besucherinnen und Besucher willkommen.
-3. Art und Umfang der zulässigen Aktivitäten werden durch die verantwortliche Person festgelegt.
+Besucherinnen und Besucher sind im Rahmen der zulässigen Kapazität und der jeweiligen Bereichsfreigaben willkommen.
 
 **3. Interne Nutzung**
 
-1. Eine hierzu berechtigte und verantwortliche Person kann den Ort oder einzelne freigegebene Bereiche für eine interne Nutzung öffnen.
-2. Die interne Nutzung richtet sich grundsätzlich an Personen, die mindestens einem Hauptnutzer nachvollziehbar zugeordnet sind.
-3. Gäste können im Einzelfall durch die verantwortliche Person zugelassen werden.
-4. Eine interne Nutzung kann auf Personen bestimmter Hauptnutzer beschränkt werden, wenn dies aus dem Zweck der Nutzung erforderlich ist.
-5. Art und Umfang der zulässigen Aktivitäten werden durch die verantwortliche Person festgelegt.
-
-<aside>
-💡
-
-**Vorschlag: Offene und interne Nutzung – gemeinsame Regel und kurze Definitionen (noch nicht übernommen)**
-
-**Gemeinsame Ergänzung zu Absatz 2:** Bei offenen und internen Nutzungen öffnet eine hierzu berechtigte verantwortliche Person den Ort oder einzelne freigegebene Bereiche und legt Art und Umfang der zulässigen Aktivitäten fest.
-
-**Offene Nutzung:** Besucherinnen und Besucher sind im Rahmen der zulässigen Kapazität und der jeweiligen Bereichsfreigaben willkommen.
-
-**Interne Nutzung:** Sie richtet sich grundsätzlich an Personen, die mindestens einem Hauptnutzer nachvollziehbar zugeordnet sind. Die verantwortliche Person kann im Einzelfall Gäste zulassen. Eine Beschränkung auf Personen bestimmter Hauptnutzer ist zulässig, wenn der Zweck der Nutzung dies erfordert.
-
-</aside>
+Sie richtet sich grundsätzlich an Personen, die mindestens einem Hauptnutzer nachvollziehbar zugeordnet sind. Die verantwortliche Person kann im Einzelfall Gäste zulassen. Eine Beschränkung auf Personen bestimmter Hauptnutzer ist zulässig, wenn der Zweck der Nutzung dies erfordert.
 
 **4. Geschlossene Nutzung**
 
@@ -180,7 +147,7 @@ Kurse und Angebote sind zeitlich begrenzte Aktivitäten mit festgelegtem Thema o
 4. Bei der Vergabe haben die Nutzungsrechte der Hauptnutzer Vorrang. Eine bestätigte externe Buchung ist anschließend wie jede andere bestätigte Buchung verbindlich.
 5. Externe Nutzungen müssen mit Zweck und Funktion des Ortes vereinbar sein. Nutzungen, deren Zweck oder Durchführung gegen geltendes Recht, Menschenwürde, Diskriminierungsschutz oder die geltenden Regelwerke verstößt, sind unzulässig. Entscheidungen richten sich nach dem konkreten Nutzungszweck und einheitlichen sachlichen Kriterien.
 
-**(2)** Für jede organisierte Nutzung ist eine verantwortliche Person zu benennen.
+**(2)** Für jede organisierte Nutzung ist eine verantwortliche Person zu benennen. Bei offenen und internen Nutzungen öffnet eine hierzu berechtigte verantwortliche Person den Ort oder einzelne freigegebene Bereiche und legt Art und Umfang der zulässigen Aktivitäten fest.
 
 **(3)** Bei jeder Nutzung sind die jeweils einschlägigen Sicherheits-, Haus-, Bereichs- und Jugendschutzregelungen einzuhalten.
 
@@ -322,7 +289,7 @@ Als signifikant gelten insbesondere
 4. wiederholte vergleichbar schwere Verstöße trotz vorheriger Aufforderung zur Verhaltensänderung,
 5. erhebliche oder wiederholte Störungen des sicheren und geordneten Betriebs oder der Rechte anderer.
 
-Geringfügige oder einmalige Regelverstöße reichen hierfür nicht aus.
+Geringfügige Regelverstöße reichen hierfür nicht aus. Ein einmaliger Verstoß kann einen längerfristigen Entzug oder ein Hausverbot nur rechtfertigen, wenn er besonders schwerwiegend ist.
 
 Das Verfahren erfolgt wie folgt:
 
@@ -335,19 +302,6 @@ Das Verfahren erfolgt wie folgt:
 7. Ein dauerhaftes Hausverbot kommt nur bei einem besonders schwerwiegenden Verstoß oder bei wiederholten signifikanten Verstößen in Betracht.
 8. Eine erneute Prüfung kann frühestens drei Monate nach der Entscheidung verlangt werden. Eine frühere Prüfung erfolgt nur, wenn wesentliche neue Tatsachen vorliegen.
 9. Bei befristeten Maßnahmen endet der Entzug automatisch mit Ablauf der festgelegten Dauer. Bei Maßnahmen von mehr als zwölf Monaten erfolgt spätestens nach zwölf Monaten eine erneute Prüfung.
-
-<aside>
-💡
-
-**Vorschlag: Hausverbote – einmalige besonders schwere Verstöße klarstellen (noch nicht übernommen)**
-
-Den Satz „Geringfügige oder einmalige Regelverstöße reichen hierfür nicht aus.“ ersetzen durch:
-
-„Geringfügige Regelverstöße reichen hierfür nicht aus. Ein einmaliger Verstoß kann einen längerfristigen Entzug oder ein Hausverbot nur rechtfertigen, wenn er besonders schwerwiegend ist.“
-
-Nummer 7 und das festgelegte Verfahren bleiben bestehen.
-
-</aside>
 
 **(6)** Maßnahmen nach Absatz 4 Nummer 3 und 4 werden mit verantwortlicher Person, Zeitpunkt, Anlass und getroffener Maßnahme dokumentiert. Maßnahmen nach Absatz 5 werden ausschließlich nach dem dort festgelegten Verfahren dokumentiert.
 
