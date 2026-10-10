@@ -2,9 +2,9 @@
 
 **Nutzungskonzept für die gemeinsame Nutzung, Organisation und Zusammenarbeit**
 
-**Konsolidierter Arbeitsentwurf · Version 1.0.0-rc.5 · 28. September 2026**
+**Konsolidierter Arbeitsentwurf · Version 1.0.0-rc.6 · 10. Oktober 2026**
 
-[Changelog](https://app.notion.com/p/Changelog-3f5a3af9437880eea9a6c46a9c9332f8?pvs=21)
+[Changelog](https://app.notion.com/p/Changelog-839cc2669a5e82d9bc3201c78fdf15a7?pvs=21)
 
 ---
 
@@ -38,15 +38,13 @@ Die Zusammenarbeit beruht auf Partnerschaft auf Augenhöhe, gegenseitigem Respek
 
 # § 2 Beteiligte Organisationen und Grundsatz der Zusammenarbeit
 
-**(1)** Die beteiligten Organisationen arbeiten am Ort partnerschaftlich und auf Augenhöhe zusammen.
+**(1)** Die beteiligten Organisationen arbeiten partnerschaftlich auf Augenhöhe zusammen.
 
-**(2)** Keine beteiligte Organisation darf durch organisatorische Abläufe faktisch von der Nutzung der ihr zugeordneten Räume, Bereiche oder Ressourcen ausgeschlossen werden.
+**(2)** Entscheidungen mit Auswirkungen auf mehrere Säulen oder mehrere Hauptnutzer werden transparent vorbereitet und unter Beteiligung der betroffenen Organisationen getroffen.
 
-**(3)** Entscheidungen mit Auswirkungen auf mehrere Säulen oder mehrere Hauptnutzer werden transparent vorbereitet und unter Beteiligung der betroffenen Organisationen getroffen.
+**(3)** ART, TECH und SPACE sind als gleichwertige Säulen des Gesamtortes zu berücksichtigen. Raumplanung, Kommunikation, Entwicklung und verfügbare Ressourcen sind nachvollziehbar und angemessen zwischen den Säulen zu berücksichtigen. Zweckgebundene Mittel bleiben unberührt.
 
-**(4)** ART, TECH und SPACE sind als gleichwertige Säulen des Gesamtortes zu berücksichtigen. Raumplanung, Kommunikation, Entwicklung und verfügbare Ressourcen sind nachvollziehbar und angemessen zwischen den Säulen zu berücksichtigen. Zweckgebundene Mittel bleiben unberührt.
-
-**(5)** Die von der Stadt Rheine für den Ort eingesetzte Koordinationsstelle handelt bereichsübergreifend im Interesse des Gesamtortes und berücksichtigt ART, TECH und SPACE gleichermaßen.
+**(4)** Die von der Stadt Rheine für den Ort eingesetzte Koordinationsstelle handelt bereichsübergreifend im Interesse des Gesamtortes und berücksichtigt ART, TECH und SPACE gleichermaßen.
 
 ---
 
@@ -83,7 +81,7 @@ Die Zusammenarbeit beruht auf Partnerschaft auf Augenhöhe, gegenseitigem Respek
 
 **(1)** Die Hauptnutzer haben Anspruch auf tatsächliche und planbare Nutzung der ihnen zugeordneten Räume.
 
-**(2)** Dauerhafte Buchungen anderer Nutzergruppen, die das Nutzungsrecht eines Hauptnutzers faktisch entziehen oder Räume dauerhaft blockieren, sind unzulässig. Wiederkehrende Buchungen müssen sachlich begründet sein und dürfen andere Hauptnutzer nicht unangemessen ausschließen.
+**(2)** Organisatorische Abläufe dürfen beteiligte Organisationen nicht faktisch von der Nutzung der ihnen zugeordneten Räume, Bereiche oder Ressourcen ausschließen. Gleiches gilt für dauerhafte Buchungen anderer Nutzergruppen; sie dürfen Räume auch nicht dauerhaft blockieren. Wiederkehrende Buchungen müssen sachlich begründet sein und dürfen andere Hauptnutzer nicht unangemessen ausschließen.
 
 **(3)** Der reguläre Unterricht des BKR sowie reguläre Kurse und Angebote der JKS haben in den hierfür vorgesehenen Bereichen Vorrang. Planbare Vorrangnutzungen sind unverzüglich nach ihrer Festlegung im Buchungs- und Belegungssystem einzutragen. Ein nicht eingetragener Vorrang kann gegenüber einer bereits bestätigten Buchung nicht nachträglich geltend gemacht werden.
 
@@ -95,15 +93,11 @@ Die Zusammenarbeit beruht auf Partnerschaft auf Augenhöhe, gegenseitigem Respek
 
 # § 5 Einheitliches Buchungs- und Belegungssystem
 
-**(1)** Für den gesamten Ort wird ein gemeinsames digitales Buchungs- und Belegungssystem verwendet.
+**(1)** Für geplante Belegungen und Buchungen ist das gemeinsame digitale Buchungs- und Belegungssystem verbindlich. Separate Systeme sind nur bei vollständiger Synchronisierung mit diesem System zulässig.
 
-**(2)** Das System ist die verbindliche Informationsquelle für geplante Belegungen und Buchungen.
+**(2)** Buchungsberechtigt sind Personen, denen ein Buchungsrecht nach § 7 Absatz 4 Nummer 1 erteilt wurde. Die Vergabe und der räumliche Umfang des Buchungsrechts richten sich nach § 7 Absatz 9 und bei gemeinsam genutzten Bereichen zusätzlich nach § 7 Absatz 10.
 
-**(3)** Separate Belegungs- oder Buchungssysteme sind nur zulässig, wenn sie vollständig mit dem gemeinsamen System synchronisiert sind.
-
-**(4)** Buchungsberechtigt sind Personen, denen ein Buchungsrecht nach § 7 Absatz 4 Nummer 1 erteilt wurde. Die Vergabe und der räumliche Umfang des Buchungsrechts richten sich nach § 7 Absatz 12 und bei gemeinsam genutzten Bereichen zusätzlich nach § 7 Absatz 13.
-
-**(5)** Bereits bestätigte Buchungen dürfen nur durch die nach § 17 für die jeweilige Ressource festgelegte Stornierungsfunktion und nur aus einem der folgenden Gründe storniert werden:
+**(3)** Bereits bestätigte Buchungen dürfen nur durch die nach § 17 für die jeweilige Ressource festgelegte Stornierungsfunktion und nur aus einem der folgenden Gründe storniert werden:
 
 1. eine gesetzliche oder behördliche Vorgabe der Nutzung entgegensteht,
 2. eine konkrete Sicherheitsgefährdung besteht,
@@ -114,17 +108,17 @@ Die Stornierung ist über das Buchungssystem unter Angabe des konkreten Grundes 
 
 Eine Stornierung aus persönlichen oder inhaltlichen Gründen ist ausgeschlossen, soweit die Nutzung dieser Nutzungsordnung und den geltenden Regelwerken entspricht.
 
-**(6)** Wartung, Reparatur, sicherheitsbedingte Sperrungen und sonstige Nichtverfügbarkeiten werden ebenfalls im gemeinsamen System sichtbar gemacht.
+**(4)** Wartung, Reparatur, sicherheitsbedingte Sperrungen und sonstige Nichtverfügbarkeiten werden ebenfalls im gemeinsamen System sichtbar gemacht.
 
-**(7)** Eine Buchung enthält mindestens die verantwortliche Person, die voraussichtliche Personenzahl, die gebuchte Ressource, den Zeitraum, den Zweck sowie besondere Anforderungen.
+**(5)** Eine Buchung enthält mindestens die verantwortliche Person, die voraussichtliche Personenzahl, die gebuchte Ressource, den Zeitraum, den Zweck sowie besondere Anforderungen.
 
-**(8)** Buchungs- und Zugangssystem werden soweit technisch möglich miteinander verknüpft und verwenden einen gemeinsamen Berechtigungsstand.
+**(6)** Buchungs- und Zugangssystem werden soweit technisch möglich miteinander verknüpft und verwenden einen gemeinsamen Berechtigungsstand.
 
 ---
 
 # § 6 Arten der Nutzung und Buchung
 
-**(1)** Es werden insbesondere folgende Nutzungsformen unterschieden:
+**(1)** Es werden insbesondere folgende Nutzungsformen unterschieden, die auch im Rahmen von Veranstaltungen durchgeführt werden können:
 
 **1. Kurse und Angebote**
 
@@ -134,6 +128,15 @@ Eine Stornierung aus persönlichen oder inhaltlichen Gründen ist ausgeschlossen
 4. Teilnahmevoraussetzungen und Anmeldeverfahren dürfen nicht so ausgestaltet werden, dass faktisch nur ein vorab bestimmter oder geschlossener Personenkreis teilnehmen kann.
 5. Mit Ablauf des Anmeldezeitraums oder bei Erreichen der vorgesehenen Teilnehmendenzahl kann die Anmeldung geschlossen werden.
 6. Das Schließen der Anmeldung führt nicht dazu, dass der Kurs oder das Angebot als geschlossene Nutzung gilt.
+
+<aside>
+💡
+
+**Vorschlag: Kurse und Angebote – sechs Unterpunkte zusammenfassen (noch nicht übernommen)**
+
+Kurse und Angebote sind zeitlich begrenzte Aktivitäten mit festgelegtem Thema oder Zweck. Anmeldezeiträume und nachvollziehbare Teilnahmevoraussetzungen können festgelegt werden. Wer diese erfüllt, muss während des Anmeldezeitraums eine tatsächliche, zugängliche Anmeldemöglichkeit erhalten. Voraussetzungen und Anmeldeverfahren dürfen die Teilnahme nicht faktisch auf einen vorab bestimmten oder geschlossenen Personenkreis beschränken. Nach Fristablauf oder bei erreichter Teilnehmendenzahl darf die Anmeldung geschlossen werden. Dadurch gilt der Kurs oder das Angebot nicht als geschlossene Nutzung.
+
+</aside>
 
 **2. Offene Nutzung**
 
@@ -149,6 +152,19 @@ Eine Stornierung aus persönlichen oder inhaltlichen Gründen ist ausgeschlossen
 4. Eine interne Nutzung kann auf Personen bestimmter Hauptnutzer beschränkt werden, wenn dies aus dem Zweck der Nutzung erforderlich ist.
 5. Art und Umfang der zulässigen Aktivitäten werden durch die verantwortliche Person festgelegt.
 
+<aside>
+💡
+
+**Vorschlag: Offene und interne Nutzung – gemeinsame Regel und kurze Definitionen (noch nicht übernommen)**
+
+**Gemeinsame Ergänzung zu Absatz 2:** Bei offenen und internen Nutzungen öffnet eine hierzu berechtigte verantwortliche Person den Ort oder einzelne freigegebene Bereiche und legt Art und Umfang der zulässigen Aktivitäten fest.
+
+**Offene Nutzung:** Besucherinnen und Besucher sind im Rahmen der zulässigen Kapazität und der jeweiligen Bereichsfreigaben willkommen.
+
+**Interne Nutzung:** Sie richtet sich grundsätzlich an Personen, die mindestens einem Hauptnutzer nachvollziehbar zugeordnet sind. Die verantwortliche Person kann im Einzelfall Gäste zulassen. Eine Beschränkung auf Personen bestimmter Hauptnutzer ist zulässig, wenn der Zweck der Nutzung dies erfordert.
+
+</aside>
+
 **4. Geschlossene Nutzung**
 
 1. Eine geschlossene Nutzung liegt vor, wenn sie durch einen Hauptnutzer organisiert wird und die Teilnahme auf einen vorab bestimmten Personenkreis beschränkt ist.
@@ -160,13 +176,9 @@ Eine Stornierung aus persönlichen oder inhaltlichen Gründen ist ausgeschlossen
 
 1. Eine externe Nutzung liegt vor, wenn Räume oder Ressourcen einer keinem Hauptnutzer zugeordneten Person oder Organisation zur eigenständigen Nutzung überlassen werden. Dies gilt unabhängig davon, ob der Teilnehmerkreis offen oder geschlossen ist.
 2. Externe Nutzungen bedürfen der Freigabe eines Hauptnutzers des betroffenen Bereichs. Werden Nutzungsrechte weiterer Hauptnutzer berührt, ist deren Zustimmung erforderlich.
-3. Für externe Nutzungen gelten die Standardbedingungen nach Absatz 6 sowie die Haftungsregelungen nach § 14. Abweichungen, Entgelte und besondere Anforderungen werden im Einzelfall vereinbart.
+3. Für externe Nutzungen gelten Absatz 6 und §§ 13–14.
 4. Bei der Vergabe haben die Nutzungsrechte der Hauptnutzer Vorrang. Eine bestätigte externe Buchung ist anschließend wie jede andere bestätigte Buchung verbindlich.
-5. Externe Nutzungen müssen mit Zweck und Funktion des Ortes vereinbar sein. Unzulässig sind Nutzungen, deren Zweck oder Durchführung gegen geltendes Recht, die Menschenwürde, den Schutz vor Diskriminierung oder die geltenden Regelwerke des Ortes verstößt. Die Entscheidung erfolgt anhand des konkreten Nutzungszwecks und nach einheitlichen, sachlichen Kriterien.
-
-**6. Veranstaltungen**
-
-Veranstaltungen können im Rahmen der in den Nummern 1 bis 5 genannten Nutzungsformen durchgeführt werden.
+5. Externe Nutzungen müssen mit Zweck und Funktion des Ortes vereinbar sein. Nutzungen, deren Zweck oder Durchführung gegen geltendes Recht, Menschenwürde, Diskriminierungsschutz oder die geltenden Regelwerke verstößt, sind unzulässig. Entscheidungen richten sich nach dem konkreten Nutzungszweck und einheitlichen sachlichen Kriterien.
 
 **(2)** Für jede organisierte Nutzung ist eine verantwortliche Person zu benennen.
 
@@ -176,14 +188,15 @@ Veranstaltungen können im Rahmen der in den Nummern 1 bis 5 genannten Nutzungsf
 
 **(5)** Eine exklusive Nutzung muss im Buchungseintrag vermerkt werden.
 
-**(6)** Für externe Nutzungen gelten folgende Standardbedingungen:
+**(6)** Für externe Nutzungen gelten §§ 13–14 sowie folgende Standardbedingungen:
 
 1. Zugang und Nutzung sind auf die freigegebenen Räume, Zeiten und Zwecke beschränkt.
-2. Für verursachte Schäden haftet die externe nutzende Person oder Organisation nach den gesetzlichen Vorschriften.
-3. Räume und Ausstattung sind sauber und ordnungsgemäß zu hinterlassen. Schäden und Störungen sind unverzüglich zu melden.
-4. Entgelte, Kautionen, Versicherungsnachweise und besondere Anforderungen werden nach einheitlichen sachlichen Kriterien festgelegt.
+2. Räume und Ausstattung sind sauber und ordnungsgemäß zu hinterlassen. Schäden und Störungen sind unverzüglich über den Meldeweg nach § 13 Absatz 4 zu melden.
+3. Entgelte, Kautionen, Versicherungsnachweise und besondere Anforderungen werden nach einheitlichen sachlichen Kriterien festgelegt.
 
-Bei Veranstaltungen sind, soweit für die jeweilige Veranstaltung erforderlich, insbesondere Raum, Zeitraum, erwartete Personenzahl, Zugang, Auf- und Abbau, Technik, Reinigung, Sicherheit sowie Kinder- und Jugendschutz im Buchungs- und Belegungssystem beziehungsweise mit den hierfür festgelegten Funktionen abzustimmen.
+Abweichungen, Entgelte und besondere Anforderungen werden im Einzelfall vereinbart.
+
+Bei Veranstaltungen sind, soweit erforderlich, die Buchungsdaten nach § 5 Absatz 5 sowie Zugang, Auf- und Abbau, Technik, Reinigung, Sicherheit sowie Kinder- und Jugendschutz im Buchungs- und Belegungssystem beziehungsweise mit den hierfür festgelegten Funktionen abzustimmen.
 
 Besondere Anforderungen aufgrund von Größe, Art oder Gefährdungspotential der Veranstaltung bleiben unberührt.
 
@@ -191,9 +204,9 @@ Besondere Anforderungen aufgrund von Größe, Art oder Gefährdungspotential der
 
 # § 7 Zugang und digitales Berechtigungssystem
 
-**(1)** Der Zugang erfolgt grundsätzlich über ein digitales Zugangs- und Berechtigungssystem. Berechtigungen werden personenbezogen vergeben und können zeitlich, räumlich und sachlich begrenzt werden.
+**(1)** Der Zugang erfolgt grundsätzlich über ein digitales Zugangs- und Berechtigungssystem. Zugangs- und Funktionsberechtigungen werden personenbezogen vergeben und können zeitlich, räumlich und sachlich begrenzt werden. Sie gelten nur für die freigegebenen Bereiche und Ressourcen und begründen keine weitergehenden Nutzungsrechte.
 
-**(2)** Eine Berechtigung für einen Bereich begründet keine automatische Berechtigung für andere Bereiche oder Ressourcen und keine weitergehenden Nutzungsrechte.
+**(2)** Zugangs- und Funktionsberechtigungen werden unabhängig voneinander vergeben und können einzeln oder kombiniert erteilt werden. Keine Berechtigung schließt eine andere automatisch ein. Buchungsrechte setzen keine Zugangsberechtigung voraus. Hausrechtsbefugnisse ergeben sich ausschließlich aus § 8 und werden nicht automatisch durch Zugangs- oder Funktionsberechtigungen begründet.
 
 **(3) Personengruppen und Zugangsstatus**
 
@@ -205,7 +218,7 @@ Besondere Anforderungen aufgrund von Größe, Art oder Gefährdungspotential der
     
     Personen gelten als einem Hauptnutzer zugeordnet, wenn eine nachvollziehbare organisatorische Beziehung besteht, insbesondere durch Mitgliedschaft, Beschäftigung, schulische Zugehörigkeit, ehrenamtliche Tätigkeit oder eine vergleichbare Beziehung.
     
-    Die Zuordnung begründet für sich allein keine Zugangsberechtigung.
+    Organisatorische Zugehörigkeit, insbesondere Mitgliedschaft oder Beschäftigung, begründet für sich allein keine Zugangsberechtigung.
     
 - **Zugangsberechtigte Personen**
     
@@ -215,17 +228,14 @@ Besondere Anforderungen aufgrund von Größe, Art oder Gefährdungspotential der
     2. interne Nutzungen,
     3. externe Nutzungen, soweit diese nach § 6 freigegeben sind,
     4. geschlossene Nutzungen.
-    
-    Eine Zugangsberechtigung begründet nicht automatisch ein Buchungsrecht, eine Berechtigung zur offenen Nutzung, Hausrechtsbefugnisse oder Maschinen- und Anlagenberechtigungen.
-    
 
 **(4) Funktionsberechtigungen**
 
-Unabhängig von der Einordnung nach Absatz 3 können Personen einzeln oder kombiniert folgende Funktionsberechtigungen erhalten:
+Unabhängig vom Zugangsstatus nach Absatz 3 können folgende Funktionsberechtigungen erteilt werden:
 
 - **Buchungsrecht**
     
-    Das Buchungsrecht berechtigt dazu, für die jeweils freigegebenen Ressourcen selbstständig Buchungen im gemeinsamen Buchungs- und Belegungssystem anzulegen. Das Buchungsrecht setzt keine Zugangsberechtigung voraus.
+    Das Buchungsrecht berechtigt dazu, für die jeweils freigegebenen Ressourcen selbstständig Buchungen im gemeinsamen Buchungs- und Belegungssystem anzulegen.
     
 - **Berechtigung zur offenen Nutzung**
     
@@ -239,18 +249,12 @@ Unabhängig von der Einordnung nach Absatz 3 können Personen einzeln oder kombi
     
 - **Maschinen- und Anlagenberechtigungen**
     
-    Berechtigungen zur Nutzung bestimmter Maschinen und Anlagen werden unabhängig von den übrigen Zugangs- und Funktionsberechtigungen vergeben und setzen die jeweils erforderlichen Einweisungen oder Qualifikationen voraus.
+    Berechtigungen zur Nutzung bestimmter Maschinen und Anlagen setzen die jeweils erforderlichen Einweisungen oder Qualifikationen voraus.
     
 
-**(5)** Funktionsberechtigungen können zeitlich, räumlich und sachlich beschränkt werden. Sie begründen keine Zugangsberechtigung, sofern diese nicht ausdrücklich zusätzlich erteilt wurde.
+**(5)** Es bestehen grundsätzlich keine allgemeinen Sperrzeiten. Einschränkungen aufgrund von Sicherheit, Kinder- und Jugendschutz, Lärmschutz, Veranstaltungen, Wartung sowie behördlichen oder gesetzlichen Vorgaben sind zulässig.
 
-**(6)** Hausrechtsbefugnisse ergeben sich ausschließlich aus § 8 und werden nicht automatisch durch Zugangs- oder Funktionsberechtigungen begründet.
-
-**(7)** Es bestehen grundsätzlich keine allgemeinen Sperrzeiten. Einschränkungen aufgrund von Sicherheit, Kinder- und Jugendschutz, Lärmschutz, Veranstaltungen, Wartung sowie behördlichen oder gesetzlichen Vorgaben sind zulässig.
-
-**(8)** Eine Beschäftigung bei der Stadt Rheine, dem Kreis Steinfurt, dem [ARTandTECH.space](http://ARTandTECH.space) e.V., dem BKR oder einer anderen beteiligten Organisation begründet für sich allein keine Zugangsberechtigung.
-
-**(9) Dauerhafte Zugangsberechtigung**
+**(6) Dauerhafte Zugangsberechtigung**
 
 Eine dauerhafte Zugangsberechtigung kann Personen erteilt werden, die
 
@@ -262,39 +266,29 @@ Eine dauerhafte Zugangsberechtigung kann Personen erteilt werden, die
 
 Bei der Beurteilung der persönlichen Eignung und Zuverlässigkeit können insbesondere bisherige Erfahrungen im Umgang mit der Person und dem Ort berücksichtigt werden.
 
-**(10)** Ob ein erweitertes Führungszeugnis erforderlich ist, richtet sich nach den gesetzlichen Anforderungen und dem Kinder- und Jugendschutzkonzept unter Berücksichtigung von Art, Intensität und Dauer des Kontakts mit Minderjährigen.
+**(7)** Ob ein erweitertes Führungszeugnis erforderlich ist, richtet sich nach den gesetzlichen Anforderungen und dem Kinder- und Jugendschutzkonzept unter Berücksichtigung von Art, Intensität und Dauer des Kontakts mit Minderjährigen.
 
-**(11) Temporäre Zugangsberechtigung**
+**(8) Temporäre Zugangsberechtigung**
 
-Für zeitlich oder sachlich begrenzte Nutzungen kann eine temporäre Zugangsberechtigung vergeben werden. Dies gilt insbesondere für Kurse, Veranstaltungen, externe Nutzungen, Projekte oder vergleichbare Tätigkeiten.
+Für zeitlich oder sachlich begrenzte Nutzungen können temporäre Zugangsberechtigungen erteilt werden. Sie gelten nur für die erforderlichen Bereiche und den erforderlichen Zeitraum und enden mit Ablauf ihrer Gültigkeit automatisch. Eine Zuordnung zu einem Hauptnutzer ist nicht erforderlich. Erforderliche Sicherheits-, Qualifikations- und Jugendschutzvoraussetzungen gelten weiterhin.
 
-Die Berechtigung ist auf die erforderlichen Bereiche und den erforderlichen Zeitraum zu begrenzen und endet automatisch mit Ablauf der festgelegten Gültigkeit.
-
-Eine Zuordnung zu einem Hauptnutzer ist für eine temporäre Zugangsberechtigung nicht erforderlich. Die jeweils erforderlichen Sicherheits-, Qualifikations- und Jugendschutzvoraussetzungen bleiben unberührt.
-
-**(12) Vergabe von Zugangs- und Funktionsberechtigungen**
+**(9) Vergabe von Zugangs- und Funktionsberechtigungen**
 
 Jeder Hauptnutzer benennt bis zu zwei berechtigungsverantwortliche Personen. Diese entscheiden innerhalb der dem Hauptnutzer zugeordneten Räume, Bereiche und Ressourcen über die Vergabe dauerhafter und temporärer Zugangsberechtigungen sowie der Funktionsberechtigungen nach Absatz 4.
 
-Bei dauerhaften Zugangsberechtigungen prüfen die Berechtigungsverantwortlichen die Voraussetzungen nach Absatz 9 und gegebenenfalls Absatz 10.
+Bei dauerhaften Zugangsberechtigungen prüfen die Berechtigungsverantwortlichen die Voraussetzungen nach Absatz 6 und gegebenenfalls Absatz 7.
 
-**(13) Gemeinsam genutzte Bereiche**
+**(10) Gemeinsam genutzte Bereiche**
 
 Bei Bereichen mit mehreren Hauptnutzern kann jeder Hauptnutzer Berechtigungen für die ihm zugeordneten Personen im Rahmen seiner Nutzungsrechte vergeben.
 
 Temporäre Berechtigungen für externe Personen können durch den Hauptnutzer vergeben werden, der die jeweilige Nutzung verantwortet.
 
-Weitergehende Maschinen- und Anlagenberechtigungen werden hiervon unabhängig vergeben.
+**(11) Technische Verwaltung und Dokumentation**
 
-**(14) Technische Verwaltung und Dokumentation**
+Nur die benannten Administratoren des gemeinsamen Berechtigungssystems richten Zugangs- und Funktionsberechtigungen technisch ein, ändern oder löschen sie. Sie setzen Entscheidungen der Berechtigungsverantwortlichen um. Ihre administrative Rolle allein berechtigt sie nicht zur Vergabeentscheidung. Vergabe, Änderung, Befristung, Entzug und Erlöschen werden im digitalen Berechtigungssystem nachvollziehbar dokumentiert.
 
-Die technische Einrichtung, Änderung und Löschung von Zugangs- und Funktionsberechtigungen erfolgt ausschließlich durch die hierfür benannten Administratoren des gemeinsamen Berechtigungssystems.
-
-Die Administratoren setzen die Entscheidungen der Berechtigungsverantwortlichen technisch um. Über die Vergabe von Berechtigungen entscheiden sie nicht allein aufgrund ihrer administrativen Rolle.
-
-Vergabe, Änderung, Befristung, Entzug und Erlöschen von Zugangs- und Funktionsberechtigungen werden im digitalen Berechtigungssystem nachvollziehbar dokumentiert.
-
-**(15) Erlöschen von Berechtigungen**
+**(12) Erlöschen von Berechtigungen**
 
 Zugangs- und Funktionsberechtigungen erlöschen automatisch, wenn eine für ihre Erteilung maßgebliche Grundlage entfällt, insbesondere eine Funktion, Zuordnung, ein Nutzungszweck oder eine erforderliche Voraussetzung. Eine Fortführung bedarf einer erneuten Erteilung.
 
@@ -342,6 +336,19 @@ Das Verfahren erfolgt wie folgt:
 8. Eine erneute Prüfung kann frühestens drei Monate nach der Entscheidung verlangt werden. Eine frühere Prüfung erfolgt nur, wenn wesentliche neue Tatsachen vorliegen.
 9. Bei befristeten Maßnahmen endet der Entzug automatisch mit Ablauf der festgelegten Dauer. Bei Maßnahmen von mehr als zwölf Monaten erfolgt spätestens nach zwölf Monaten eine erneute Prüfung.
 
+<aside>
+💡
+
+**Vorschlag: Hausverbote – einmalige besonders schwere Verstöße klarstellen (noch nicht übernommen)**
+
+Den Satz „Geringfügige oder einmalige Regelverstöße reichen hierfür nicht aus.“ ersetzen durch:
+
+„Geringfügige Regelverstöße reichen hierfür nicht aus. Ein einmaliger Verstoß kann einen längerfristigen Entzug oder ein Hausverbot nur rechtfertigen, wenn er besonders schwerwiegend ist.“
+
+Nummer 7 und das festgelegte Verfahren bleiben bestehen.
+
+</aside>
+
 **(6)** Maßnahmen nach Absatz 4 Nummer 3 und 4 werden mit verantwortlicher Person, Zeitpunkt, Anlass und getroffener Maßnahme dokumentiert. Maßnahmen nach Absatz 5 werden ausschließlich nach dem dort festgelegten Verfahren dokumentiert.
 
 **(7)** Gesetzliche Zuständigkeiten, insbesondere solche des Schulrechts während schulischer Nutzung, bleiben unberührt.
@@ -384,7 +391,7 @@ Das Verfahren erfolgt wie folgt:
 
 **(2)** Auf dem Hof besteht grundsätzlich Parkverbot.
 
-**(3)** Ausgenommen ist notwendiger Liefer-, Lade- und Abholverkehr. Dazu gehören insbesondere das Bringen oder Abholen von Material, Getränken, Maschinen, Anhängern oder vergleichbaren Gegenständen.
+**(3)** Ausgenommen ist notwendiger Liefer-, Lade- und Abholverkehr.
 
 **(4)** Liefer- und Ladeverkehr ist mit den anwesenden verantwortlichen Personen abzustimmen, insbesondere wenn sich Kinder oder andere Besucherinnen und Besucher auf dem Hof befinden.
 
@@ -428,13 +435,11 @@ Das Verfahren erfolgt wie folgt:
 
 **(1)** Informationen mit Auswirkungen auf mehrere Nutzergruppen werden über gemeinsame, nachvollziehbare Kommunikationswege zugänglich gemacht.
 
-**(2)** Belegungen werden grundsätzlich über das gemeinsame Buchungs- und Belegungssystem sichtbar gemacht.
+**(2)** Relevante Änderungen zu Zugängen, Raumverfügbarkeit, Veranstaltungen, Sicherheitsfragen, Wartungen und längerfristigen Sperrungen werden den betroffenen Nutzergruppen rechtzeitig mitgeteilt.
 
-**(3)** Relevante Änderungen zu Zugängen, Raumverfügbarkeit, Veranstaltungen, Sicherheitsfragen, Wartungen und längerfristigen Sperrungen werden den betroffenen Nutzergruppen rechtzeitig mitgeteilt.
+**(3)** Entscheidungen gemeinsamer Gremien werden in geeigneter Form dokumentiert.
 
-**(4)** Entscheidungen gemeinsamer Gremien werden in geeigneter Form dokumentiert.
-
-**(5)** Transparenz endet dort, wo Persönlichkeitsrechte, Datenschutz, Sicherheitsinteressen oder gesetzliche Verschwiegenheitspflichten entgegenstehen.
+**(4)** Transparenz endet dort, wo Persönlichkeitsrechte, Datenschutz, Sicherheitsinteressen oder gesetzliche Verschwiegenheitspflichten entgegenstehen.
 
 ---
 
@@ -481,7 +486,7 @@ Dies betrifft insbesondere:
 
 **(4)** Zuständigkeiten werden funktionsbezogen und nicht personenbezogen beschrieben.
 
-**(5)** Die Zuständigkeitsmatrix legt je Ressource fest, wer Buchungen nach § 5 Absatz 5 stornieren darf.
+**(5)** Die Zuständigkeitsmatrix legt je Ressource fest, wer Buchungen nach § 5 Absatz 3 stornieren darf.
 
 ---
 
@@ -503,7 +508,7 @@ Dies betrifft insbesondere:
 
 # § 19 Änderungen und Fortgeltung
 
-**(1)** Diese Nutzungsordnung tritt mit Zustimmung der zuständigen Vertragspartner beziehungsweise Gremien in Kraft. Ihre Anwendung wird zunächst für drei Monate erprobt. Die Vertragspartner überprüfen sie rechtzeitig vor Ablauf gemeinsam und entscheiden über Verlängerung oder Neufassung. Bis zum Inkrafttreten einer gemeinsam beschlossenen Neuregelung gilt diese Fassung fort.
+**(1)** Diese Nutzungsordnung tritt mit Zustimmung der zuständigen Vertragspartner beziehungsweise Gremien in Kraft. Ihre Anwendung wird zunächst für drei Monate erprobt. Die Vertragspartner überprüfen sie rechtzeitig vor Ablauf gemeinsam und entscheiden über Verlängerung oder Neufassung.
 
 **(2)** Die Nutzungsordnung wird von den beteiligten Vertragspartnern gemeinsam und im Einvernehmen fortgeschrieben. Inhaltliche Änderungen bedürfen der Zustimmung aller von der Änderung betroffenen Vertragspartner.
 
