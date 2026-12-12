@@ -2,14 +2,23 @@
 #let association-address = "Lindenstraße 11 · 48431 Rheine"
 #let document-title = "Beitragsordnung"
 #let document-date = "25. April 2024"
-#let document-version = "Beschlossen am 25.04.2024"
+#let document-version = "Entwurf 2026 · nicht beschlossen"
+#let draft-notice = [#strong[#emph[Die vorliegende Fassung der Beitragsordnung wurde noch nicht beschlossen und ist daher nicht gültig.]]]
+#let draft-watermark = place(center + horizon)[
+  #rotate(-35deg)[
+    #text(size: 44pt, weight: "bold", fill: rgb("#eeeeee"))[ENTWURF · NICHT BESCHLOSSEN]
+  ]
+]
 
 #set text(lang: "de", size: 11pt)
 #set document(
   title: "Beitragsordnung ARTandTECH.space e.V.",
   author: "ARTandTECH.space e.V.",
 )
-#set page(margin: (top: 4.5cm, bottom: 2.5cm, left: 2.5cm, right: 2.5cm))
+#set page(
+  margin: (top: 4.5cm, bottom: 2.5cm, left: 2.5cm, right: 2.5cm),
+  background: draft-watermark,
+)
 #set par(justify: true)
 #set enum(numbering: "(1)")
 #set heading(numbering: n => [§ #numbering("1", n)])
@@ -66,10 +75,14 @@
   #image("assets/logo.png", width: 30%)
 ]
 
+#v(1em)
+#align(center)[#draft-notice]
+
 #pagebreak()
 #set page(
   header: document-header,
   footer: document-frontmatter-footer,
+  background: draft-watermark,
 )
 #outline(title: [Inhaltsverzeichnis])
 #pagebreak()
@@ -77,6 +90,7 @@
 #set page(
   header: document-header,
   footer: document-footer,
+  background: draft-watermark,
 )
 
 = Grundsatz
@@ -124,6 +138,16 @@ Die folgenden Beiträge sind Mindestbeiträge.
 )
 ]
 
+Der Familienbeitrag umfasst bis zu zwei volljährige Personen und deren
+minderjährige Kinder, die in einem gemeinsamen Haushalt leben.
+Schüler:innen, Studierende, Auszubildende und Freiwilligendienstleistende
+können mit geeignetem Nachweis bis zur Vollendung des 25. Lebensjahres
+im Familienbeitrag berücksichtigt werden.
+
+Ermäßigte Beiträge werden auf Antrag und gegen Vorlage eines geeigneten
+Nachweises gewährt. Änderungen der Beitragshöhe gelten ab dem folgenden
+Beitragsjahr, sofern die Mitgliederversammlung nichts anderes beschließt.
+
 Jedes Mitglied kann freiwillig einen höheren Beitrag zahlen. Bei
 besonderen finanziellen Notlagen kann der Vorstand die Beiträge stunden
 oder erlassen.
@@ -137,14 +161,10 @@ Ein Aufnahmebeitrag wird nicht erhoben.
 Zahlungen müssen spätestens am nächsten Werktag nach Fälligkeit auf dem
 Konto des Vereins eingegangen sein. Ist die Zahlung zu diesem Zeitpunkt
 beim Verein nicht eingegangen, befindet sich das Mitglied mit seiner
-Zahlungsverpflichtung in Verzug. Der ausstehende Beitrag wird dann mit
-einem Säumniszuschlag von 1,00 € je 7 Kalendertage belegt. Weist das
-Konto eines Mitglieds zum Zeitpunkt der Abbuchung des Beitrags, der
-Gebühren oder der Umlage keine Deckung auf, so haftet das Mitglied dem
-Verein gegenüber für sämtliche dem Verein mit der Einziehung des
-Beitrages (einschl. Kosten für Rücklastschriften) verbundenen Kosten.
-Dies gilt auch für den Fall, dass ein bezogenes Konto erloschen ist und
-das Mitglied dies dem Verein nicht mitgeteilt hat. Muss ein Mitglied
+Zahlungsverpflichtung in Verzug. Rücklastschriftkosten, die das Mitglied
+zu vertreten hat, sind dem Verein zu erstatten. Dies gilt auch für den
+Fall, dass ein bezogenes Konto erloschen ist und das Mitglied dies dem
+Verein nicht mitgeteilt hat. Muss ein Mitglied
 wegen fehlender Beitragszahlungen schriftlich zur Zahlung aufgefordert
 werden, werden folgende Mahnkosten fällig:
 
@@ -179,20 +199,23 @@ Derzeit sind diese nicht festgesetzt.
 
 + Änderungen der persönlichen Angaben sind schnellstmöglich mitzuteilen.
 
-+ Mitgliedsbeiträge, Gebühren und Umlagen werden im
-  SEPA-Basis-Lastschriftverfahren eingezogen. Das Mitglied hat sich
-  hierzu bei Eintritt in den Verein zu verpflichten, ein SEPA-
-  Lastschriftmandat zu erteilen sowie für eine ausreichende Deckung des
-  bezogenen Kontos zu sorgen. Der Mitgliedsbeitrag wird unter Angabe
++ Mitgliedsbeiträge, Gebühren und Umlagen werden grundsätzlich im
+  SEPA-Basis-Lastschriftverfahren eingezogen. In begründeten Fällen kann
+  der Vorstand die Zahlung per Überweisung anstelle des
+  Lastschriftverfahrens zulassen. Für die Lastschrift erteilt das Mitglied
+  bei Eintritt in den Verein ein SEPA-Lastschriftmandat und sorgt für
+  eine ausreichende Deckung des bezogenen Kontos. Der Mitgliedsbeitrag wird unter Angabe
   einer Gläubiger-ID und der Mandatsreferenz jährlich zum 1. Februar
   eingezogen. Fällt dieser nicht auf einen Bankarbeitstag, erfolgt der
-  Einzug am unmittelbar darauf folgenden Bankarbeitstag.
+  Einzug am unmittelbar darauf folgenden Bankarbeitstag. Der Verein
+  informiert das Mitglied spätestens 14 Kalendertage vor dem Einzug
+  über Betrag, Fälligkeit, Gläubiger-ID und Mandatsreferenz. Eine
+  kürzere Frist kann mit dem Mitglied vereinbart werden.
 
 + Das Mitglied hat für eine pünktliche Entrichtung des Beitrages, der
   Gebühren und Umlagen Sorge zu tragen. Gebühren, Umlagen und sonstige
   Beiträge werden unter Bekanntgabe eines besonderen Datums fällig und
-  eingezogen. Zwischen der Bekanntgabe und dem Einzug liegen mindestens
-  28 Kalendertage
+  eingezogen. Für die Vorabinformation gilt Absatz (3).
 
 + Der Vorstand ist ermächtigt, die Zahlung von Beiträgen auf Antrag zu
   stunden, zu ermäßigen, zu erlassen oder eine Ratenzahlung zu
@@ -225,11 +248,10 @@ Derzeit sind diese nicht festgesetzt.
 = Vereinsaustritt
 <vereinsaustritt>
 Der Austritt aus dem Verein kann nur unter Beachtung des § 5 der Satzung
-erfolgen. Mitgliedsbeiträge, die im Jahr des Austritts eingezogen
-wurden, werden nicht erstattet.
+erfolgen. Die Beitragspflicht besteht bis zum Ende der Mitgliedschaft.
+Bereits gezahlte Mitgliedsbeiträge werden nicht anteilig erstattet.
 
 #v(1.2em)
 #align(center)[
-  #strong[#emph[Vorliegende Fassung der Beitragsordnung wurde in der
-  Mitgliederversammlung am 25.04.2024 beschlossen.]]
+  #draft-notice
 ]

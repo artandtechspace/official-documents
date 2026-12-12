@@ -2,14 +2,23 @@
 #let association-address = "Lindenstraße 11 · 48431 Rheine"
 #let document-title = "Vereinssatzung"
 #let document-date = "24. April 2024"
-#let document-version = "Beschlossen am 25.04.2024"
+#let document-version = "Entwurf 2026 · nicht beschlossen"
+#let draft-notice = [#strong[#emph[Die vorliegende Fassung der Satzung wurde noch nicht beschlossen und ist daher nicht gültig.]]]
+#let draft-watermark = place(center + horizon)[
+  #rotate(-35deg)[
+    #text(size: 44pt, weight: "bold", fill: rgb("#eeeeee"))[ENTWURF · NICHT BESCHLOSSEN]
+  ]
+]
 
 #set text(lang: "de", size: 11pt)
 #set document(
   title: "Vereinssatzung ARTandTECH.space e.V.",
   author: "ARTandTECH.space e.V.",
 )
-#set page(margin: (top: 4.5cm, bottom: 2.5cm, left: 2.5cm, right: 2.5cm))
+#set page(
+  margin: (top: 4.5cm, bottom: 2.5cm, left: 2.5cm, right: 2.5cm),
+  background: draft-watermark,
+)
 #set par(justify: true)
 #set enum(numbering: "(1)")
 #set heading(numbering: n => [§ #numbering("1", n)])
@@ -66,6 +75,9 @@
   #image("assets/logo.png", width: 30%)
 ]
 
+#v(1em)
+#align(center)[#draft-notice]
+
 #align(center)[
   #text(size: 13pt, weight: "bold")[Zusammenfassung]
 ]
@@ -86,6 +98,7 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 #set page(
   header: statuten-header,
   footer: statuten-frontmatter-footer,
+  background: draft-watermark,
 )
 #outline(title: [Inhaltsverzeichnis])
 #pagebreak()
@@ -93,6 +106,7 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 #set page(
   header: statuten-header,
   footer: statuten-footer,
+  background: draft-watermark,
 )
 
 = Name, Sitz, Geschäftsjahr
@@ -215,8 +229,8 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 
   Die Einleitung des Ausschlussverfahrens sowie die Entscheidung darüber
   werden dem Mitglied in einfacher Briefform mitgeteilt. Der Beschluss
-  über den Ausschluss ist mit einer Mehrheit von zwei Dritteln des
-  Vorstands zu fassen. Vor der Beschlussfassung ist dem Mitglied unter
+  über den Ausschluss ist mit einer Mehrheit von zwei Dritteln der
+  stimmberechtigten Vorstandsmitglieder zu fassen. Vor der Beschlussfassung ist dem Mitglied unter
   Einhaltung einer Mindestfrist von 10 Tagen Gelegenheit zu geben, sich
   persönlich zu rechtfertigen. Eine schriftliche Stellungnahme ist
   möglich. Gegen den Ausschluss steht dem Mitglied die Berufung an die
@@ -224,8 +238,7 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
   30 Tagen nach Zugang des Ausschlusses, an den Vorstand zu richten. Die
   Berufung hat keine aufschiebende Wirkung. Die Mitgliederversammlung
   entscheidet mit der Mehrheit von zwei Dritteln der anwesenden
-  Mitglieder endgültig über den Ausschluss. Der Rechtsweg vor einem
-  ordentlichen Gericht ist ausgeschlossen.
+  Mitglieder vereinsintern endgültig über den Ausschluss.
 
 = Mitgliedsbeiträge
 <mitgliedsbeiträge>
@@ -394,16 +407,20 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
   der Kassiererin/des Kassierers benannt werden. Vorstandsmitgliedern kann
   durch Beschluss des Vorstands ein besonderer Geschäftsbereich
   zugewiesen werden. Es können nur Mitglieder des Vereins
-  Vorstandsmitglied werden. Alle Vorstandsmitglieder sind
-  stimmberechtigt.
+  Vorstandsmitglied werden. Stimmberechtigt sind die Mitglieder des
+  geschäftsführenden Vorstands. Die Beisitzer:innen nehmen beratend an
+  den Sitzungen des Vorstands teil.
 
-+ Geborene Mitglieder: Je eine von der Stadt Rheine und dem Kreis
++ Geborene Mitglieder: Je eine von der Stadt Rheine und eine vom Kreis
   Steinfurt benannte Person ist geborenes Mitglied im Vorstand. Sie muss
-  nicht Mitglied des Vereins sein. Sie nimmt im Vorstand mindestens das
-  Amt einer Stellvertreterin/eines Stellvertreters wahr.
+  nicht Mitglied des Vereins sein. Die geborenen Vorstandsmitglieder
+  nehmen zwei der fünf Stellvertretungen wahr. Die übrigen drei
+  Stellvertreter:innen werden von der Mitgliederversammlung gewählt.
 
-+ Der Vorstand wird auf die Dauer von zwei Jahren gewählt und bleibt bis
-  zur Neuwahl im Amt. Die Wiederwahl ist zulässig.
++ Die gewählten Vorstandsmitglieder werden auf die Dauer von zwei Jahren
+  gewählt und bleiben bis zur Neuwahl im Amt. Die Wiederwahl ist zulässig.
+  Die geborenen Vorstandsmitglieder bleiben für die Dauer ihrer Benennung
+  im Amt.
 
 + Der Vorstand ist für alle Angelegenheiten des Vereins zuständig,
   soweit diese nicht durch die Satzung einem anderen Organ des Vereins
@@ -423,22 +440,26 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
   Geschäftsordnung geben. Diese wird in der nächsten
   Mitgliederversammlung bekannt gegeben.
 
-+ Mit Beendigung der Vereinsmitgliedschaft endet auch die Mitgliedschaft
-  im Vereinsvorstand. Scheidet ein Mitglied des Vorstandes vorzeitig
-  aus, so können die verbleibenden Vorstandsmitglieder für die restliche
-  Amtsdauer eine Nachfolge bestimmen.
++ Bei gewählten Vorstandsmitgliedern endet mit Beendigung der
+  Vereinsmitgliedschaft auch die Mitgliedschaft im Vereinsvorstand.
+  Scheidet ein gewähltes Mitglied des Vorstandes vorzeitig aus, so können
+  die verbleibenden stimmberechtigten Vorstandsmitglieder für die
+  restliche Amtsdauer eine Nachfolge bestimmen. Die Nachfolge eines
+  geborenen Vorstandsmitglieds bestimmt die Stelle, die es benannt hat.
 
 + Der Vorstand fasst seine Beschlüsse in Sitzungen mit einfacher
   Mehrheit der abgegebenen Stimmen. Der Vorstand ist beschlussfähig,
-  wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Bei
-  Stimmengleichheit entscheidet die Stimme der/des Vorsitzenden.
+  wenn mindestens die Hälfte seiner stimmberechtigten Mitglieder
+  anwesend ist. Bei Stimmengleichheit entscheidet die Stimme der/des
+  Vorsitzenden. Stimmenthaltungen und ungültige Stimmen gelten als nicht
+  abgegebene Stimmen.
 
 + Die/der Vorsitzende beruft die Vorstandssitzungen ein und leitet sie.
   Die Beschlüsse des Vorstandes sind zu protokollieren.
 
 + Der Vorstand kann seine Beschlüsse auch im schriftlichen oder
-  mündlichen Verfahren fassen, sofern kein Vorstandsmitglied
-  widerspricht.
+  mündlichen Verfahren fassen, sofern kein stimmberechtigtes
+  Vorstandsmitglied widerspricht.
 
 = Vergütung der Tätigkeit, externe Mitarbeiter und Geschäftsführung
 <vergütung-der-tätigkeit-externe-mitarbeiter-und-geschäftsführung>
@@ -446,9 +467,14 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
   wirtschaftlichen Verhältnisse und der Haushaltslage beschließen, dass
   Vereins- und Organämter entgeltlich auf der Grundlage eines Dienst-
   oder Arbeitsvertrages oder gegen Zahlung einer pauschalen
-  Aufwandsentschädigung gem. § 3 Nr. 26a EStG ausgeübt werden. Für die
-  Entscheidung über Vertragsbeginn, Vertragsinhalte und Vertragsende ist
-  der Vorstand zuständig. Der Vorstand kann bei Bedarf und unter
+  Aufwandsentschädigung gem. § 3 Nr. 26a EStG ausgeübt werden. Eine
+  Vergütung von Vorstandsmitgliedern setzt voraus, dass die
+  Mitgliederversammlung vor Beginn der Tätigkeit über Grund und Höhe
+  der Vergütung beschließt. Betroffene Vorstandsmitglieder sind bei
+  Beschlüssen über ihre eigene Vergütung oder ihren Vertrag nicht
+  stimmberechtigt. Im Übrigen ist der Vorstand für die Entscheidung
+  über Vertragsbeginn, Vertragsinhalte und Vertragsende zuständig.
+  Der Vorstand kann bei Bedarf und unter
   Berücksichtigung der wirtschaftlichen Verhältnisse und der
   Haushaltslage ebenfalls Aufträge über Tätigkeiten für den Verein gegen
   eine angemessene Vergütung oder Honorierung an Dritte vergeben.
@@ -530,10 +556,28 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 
 = Haftung
 <haftung>
-Der Verein haftet nicht für Schäden oder Verluste, die Mitglieder bei
-Benutzung von Anlagen und Einrichtungen des Vereins oder bei
-Vereinsveranstaltungen erleiden, soweit solche Schäden nicht durch
-Versicherungen gedeckt sind. § 276 BGB bleibt unberührt.
++ Organmitglieder, besondere Vertreter:innen und Vorstandsmitglieder,
+  die unentgeltlich tätig sind oder für ihre Tätigkeit eine Vergütung
+  erhalten, die 3.300 Euro jährlich nicht übersteigt, haften dem Verein
+  und den Mitgliedern für Schäden, die sie bei der Wahrnehmung ihrer
+  Pflichten verursachen, nur bei Vorsatz oder grober Fahrlässigkeit.
+
++ Gleiches gilt für Vereinsmitglieder, denen satzungsgemäße Aufgaben
+  des Vereins übertragen wurden.
+
++ Werden die in den Absätzen (1) und (2) genannten Personen von Dritten
+  wegen eines Schadens in Anspruch genommen, den sie bei der Wahrnehmung
+  ihrer Vereinsaufgaben verursacht haben, stellt der Verein sie von der
+  Haftung frei, soweit der Schaden nicht vorsätzlich oder grob
+  fahrlässig verursacht wurde.
+
++ Der Verein haftet nicht für Schäden oder Verluste, die Mitglieder bei
+  Benutzung von Anlagen und Einrichtungen des Vereins oder bei
+  Vereinsveranstaltungen erleiden, soweit solche Schäden nicht durch
+  Versicherungen gedeckt sind. Die Haftung für Schäden aus der
+  Verletzung des Lebens, des Körpers oder der Gesundheit sowie die
+  Haftung für vorsätzlich oder grob fahrlässig verursachte Schäden
+  bleibt unberührt.
 
 = Kommunikationswege im Verein
 <kommunikationswege-im-verein>
@@ -594,6 +638,5 @@ Beschlussfassung.
 
 #v(1.2em)
 #align(center)[
-  #strong[#emph[Vorliegende Fassung der Satzung wurde in der
-  Mitgliederversammlung am 25.04.2024 beschlossen.]]
+  #draft-notice
 ]
