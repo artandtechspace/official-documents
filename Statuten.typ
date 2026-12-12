@@ -229,8 +229,8 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 
   Die Einleitung des Ausschlussverfahrens sowie die Entscheidung darüber
   werden dem Mitglied in einfacher Briefform mitgeteilt. Der Beschluss
-  über den Ausschluss ist mit einer Mehrheit von zwei Dritteln des
-  Vorstands zu fassen. Vor der Beschlussfassung ist dem Mitglied unter
+  über den Ausschluss ist mit einer Mehrheit von zwei Dritteln der
+  stimmberechtigten Vorstandsmitglieder zu fassen. Vor der Beschlussfassung ist dem Mitglied unter
   Einhaltung einer Mindestfrist von 10 Tagen Gelegenheit zu geben, sich
   persönlich zu rechtfertigen. Eine schriftliche Stellungnahme ist
   möglich. Gegen den Ausschluss steht dem Mitglied die Berufung an die
@@ -382,45 +382,45 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 
 = Vorstand
 <vorstand>
-+ Der Vorstand besteht aus der/dem Vorstandsvorsitzenden, drei von der
-  Mitgliederversammlung gewählten Stellvertreter:innen, zwei geborenen
-  Vorstandsmitgliedern, der Kassiererin/dem Kassierer sowie bis zu vier
-  Beisitzer:innen. Die geborenen Vorstandsmitglieder nehmen jeweils das Amt
-  einer Stellvertreterin/eines Stellvertreters wahr.
++ Der Vorstand besteht aus der/dem Vorstandsvorsitzenden, fünf
+  Stellvertreter:innen, der Kassiererin/dem Kassierer sowie bis zu vier
+  Beisitzer:innen.
 
 + Der geschäftsführende Vorstand im Sinne des § 26 BGB besteht aus
-  der/dem Vorstandsvorsitzenden, den drei gewählten Stellvertreter:innen,
-  den zwei geborenen Vorstandsmitgliedern sowie der Kassiererin/dem Kassierer.
-  Diese sieben Personen sind stimmberechtigt und vertreten den Verein
-  gerichtlich und außergerichtlich. Jeweils zwei von ihnen vertreten den
-  Verein gemeinsam. Beim Abschluss von Grund- oder Vermögenserwerb,
-  Kreditverträgen, laufenden finanziellen Verpflichtungen oder
-  Arbeitsverträgen vertritt die Kassiererin/der Kassierer den Verein
-  gemeinsam mit einem weiteren Mitglied des geschäftsführenden Vorstands.
+  der/dem Vorstandsvorsitzenden, fünf Stellvertreter:innen sowie der
+  Kassiererin/dem Kassierer. Diese Personen vertreten den Verein gerichtlich und
+  außergerichtlich. Zwei Mitglieder des geschäftsführenden Vorstands
+  vertreten gemeinsam. Beim Abschluss von Grund- oder Vermögenserwerb,
+  Kreditverträgen und laufenden finanziellen Verpflichtungen oder
+  Arbeitsverträgen vertritt die Kassiererin/der Kassierer den Verein gemeinsam
+  mit einem weiteren Mitglied des geschäftsführenden Vorstands aus
+  Vorsitz oder Stellvertretung.
 
 + Die Vereinigung mehrerer Vorstandsämter in einer Person ist nicht
   zulässig.
 
-+ Die/der Vorstandsvorsitzende, die drei gewählten Stellvertreter:innen,
-  die Kassiererin/der Kassierer und die Beisitzer:innen werden von der
-  Mitgliederversammlung gewählt. Sie müssen Mitglieder des Vereins sein.
-  Für die Beisitzer:innen gilt ein Mindestalter von 14 Jahren; die übrigen
-  Vorstandsmitglieder müssen volljährig sein. Die Vorstandsmitglieder sind
-  ehrenamtlich tätig. Ein Vorstandsmitglied kann als Vertretung der
-  Kassiererin/des Kassierers benannt werden. Vorstandsmitgliedern kann durch
-  Beschluss des Vorstands ein besonderer Geschäftsbereich zugewiesen werden.
-  Die Beisitzer:innen nehmen beratend an den Sitzungen des Vorstandes teil und
-  sind im Vorstand nicht stimmberechtigt.
++ Die Mitglieder des Vorstandes werden von der Mitgliederversammlung
+  gewählt, soweit im Folgenden nichts anderes geregelt ist. Die
+  Vorstandsmitglieder sind ehrenamtlich tätig. Für die Beisitzer:innen
+  gilt ein Mindestalter von 14 Jahren, die übrigen Vorstandsmitglieder
+  müssen volljährig sein. Ein Vorstandsmitglied kann als Vertretung
+  der Kassiererin/des Kassierers benannt werden. Vorstandsmitgliedern kann
+  durch Beschluss des Vorstands ein besonderer Geschäftsbereich
+  zugewiesen werden. Es können nur Mitglieder des Vereins
+  Vorstandsmitglied werden. Stimmberechtigt sind die Mitglieder des
+  geschäftsführenden Vorstands. Die Beisitzer:innen nehmen beratend an
+  den Sitzungen des Vorstands teil.
 
-+ Geborene Vorstandsmitglieder sind jeweils eine von der Stadt Rheine und eine
-  vom Kreis Steinfurt benannte volljährige natürliche Person. Sie werden nicht
-  von der Mitgliederversammlung gewählt und müssen nicht Mitglied des Vereins
-  sein.
++ Geborene Mitglieder: Je eine von der Stadt Rheine und eine vom Kreis
+  Steinfurt benannte Person ist geborenes Mitglied im Vorstand. Sie muss
+  nicht Mitglied des Vereins sein. Die geborenen Vorstandsmitglieder
+  nehmen zwei der fünf Stellvertretungen wahr. Die übrigen drei
+  Stellvertreter:innen werden von der Mitgliederversammlung gewählt.
 
-+ Die von der Mitgliederversammlung gewählten Vorstandsmitglieder werden auf
-  die Dauer von zwei Jahren gewählt und bleiben bis zur Neuwahl im Amt. Die
-  Wiederwahl ist zulässig. Das Amt eines geborenen Vorstandsmitglieds besteht
-  für die Dauer seiner Benennung.
++ Die gewählten Vorstandsmitglieder werden auf die Dauer von zwei Jahren
+  gewählt und bleiben bis zur Neuwahl im Amt. Die Wiederwahl ist zulässig.
+  Die geborenen Vorstandsmitglieder bleiben für die Dauer ihrer Benennung
+  im Amt.
 
 + Der Vorstand ist für alle Angelegenheiten des Vereins zuständig,
   soweit diese nicht durch die Satzung einem anderen Organ des Vereins
@@ -440,12 +440,12 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
   Geschäftsordnung geben. Diese wird in der nächsten
   Mitgliederversammlung bekannt gegeben.
 
-+ Bei einem gewählten Vorstandsmitglied endet mit der Beendigung der
-  Vereinsmitgliedschaft auch das Vorstandsamt. Scheidet ein gewähltes
-  Vorstandsmitglied vorzeitig aus, können die verbleibenden stimmberechtigten
-  Vorstandsmitglieder für die restliche Amtsdauer eine Nachfolge bestimmen.
-  Die Nachfolge eines geborenen Vorstandsmitglieds wird von der jeweils
-  benennungsberechtigten Körperschaft bestimmt.
++ Bei gewählten Vorstandsmitgliedern endet mit Beendigung der
+  Vereinsmitgliedschaft auch die Mitgliedschaft im Vereinsvorstand.
+  Scheidet ein gewähltes Mitglied des Vorstandes vorzeitig aus, so können
+  die verbleibenden stimmberechtigten Vorstandsmitglieder für die
+  restliche Amtsdauer eine Nachfolge bestimmen. Die Nachfolge eines
+  geborenen Vorstandsmitglieds bestimmt die Stelle, die es benannt hat.
 
 + Der Vorstand fasst seine Beschlüsse in Sitzungen mit einfacher
   Mehrheit der abgegebenen Stimmen. Der Vorstand ist beschlussfähig,
@@ -465,17 +465,16 @@ Umgang, der jedem gleiche Chancen für eine Teilhabe ermöglicht.
 <vergütung-der-tätigkeit-externe-mitarbeiter-und-geschäftsführung>
 + Der Vorstand kann bei Bedarf und unter Berücksichtigung der
   wirtschaftlichen Verhältnisse und der Haushaltslage beschließen, dass
-  Vereinsämter und sonstige Tätigkeiten außerhalb des Vorstandes
-  entgeltlich auf der Grundlage eines Dienst- oder Arbeitsvertrages oder
-  gegen Zahlung einer pauschalen Aufwandsentschädigung gem. § 3 Nr. 26a
-  EStG ausgeübt werden. Eine Vergütung von Vorstandsmitgliedern ist nur
-  zulässig, wenn die Mitgliederversammlung dies vor Beginn der Tätigkeit
-  dem Grunde und der Höhe nach beschließt. Betroffene
-  Vorstandsmitglieder sind bei der Beschlussfassung über ihre eigene
-  Vergütung oder ihren Vertrag nicht stimmberechtigt. Für die
-  Entscheidung über Vertragsbeginn, Vertragsinhalte und Vertragsende ist
-  der Vorstand zuständig, soweit diese Satzung keine Zuständigkeit der
-  Mitgliederversammlung vorsieht. Der Vorstand kann bei Bedarf und unter
+  Vereins- und Organämter entgeltlich auf der Grundlage eines Dienst-
+  oder Arbeitsvertrages oder gegen Zahlung einer pauschalen
+  Aufwandsentschädigung gem. § 3 Nr. 26a EStG ausgeübt werden. Eine
+  Vergütung von Vorstandsmitgliedern setzt voraus, dass die
+  Mitgliederversammlung vor Beginn der Tätigkeit über Grund und Höhe
+  der Vergütung beschließt. Betroffene Vorstandsmitglieder sind bei
+  Beschlüssen über ihre eigene Vergütung oder ihren Vertrag nicht
+  stimmberechtigt. Im Übrigen ist der Vorstand für die Entscheidung
+  über Vertragsbeginn, Vertragsinhalte und Vertragsende zuständig.
+  Der Vorstand kann bei Bedarf und unter
   Berücksichtigung der wirtschaftlichen Verhältnisse und der
   Haushaltslage ebenfalls Aufträge über Tätigkeiten für den Verein gegen
   eine angemessene Vergütung oder Honorierung an Dritte vergeben.
@@ -615,12 +614,18 @@ Beschlussfassung.
   Liquidator:innen, deren Aufgaben und Befugnisse sich nach den
   Vorschriften des BGB richten.
 
-+ Bei Auflösung des Vereins oder bei Wegfall steuerbegünstigter Zwecke
-  fällt das Vermögen zu gleichen Teilen an die Stadt Rheine und den
-  Kreis Steinfurt, die es unmittelbar und ausschließlich für
-  gemeinnützige Zwecke im Sinne dieser Satzung, insbesondere zur
-  Förderung von Bildung, Jugendhilfe, Wissenschaft und Forschung sowie
-  Kunst und Kultur, zu verwenden haben.
++ Bei Auflösung des Vereins oder Wegfall steuerbegünstigter Zwecke fällt
+  das Vermögen zu gleichen Teilen an die Stadt Rheine und den Kreis
+  Steinfurt (Körperschaften des öffentlichen Rechts) zwecks Verwendung
+  für die Förderung
+
+  - der Wissenschaft und Forschung (§ 52 AO Abs. 2 Ziff. 1)
+
+  - der Jugendhilfe (§ 52 AO Abs. 2 Ziff. 4)
+
+  - der Kunst und Kultur (§ 52 AO Abs. 2 Ziff. 5)
+
+  - der Erziehung, Volks- und Berufsbildung (§ 52 AO Abs. 2 Ziff. 7)
 
 = Salvatorische Klausel
 <salvatorische-klausel>
